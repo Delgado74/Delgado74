@@ -14,6 +14,8 @@
 Puedo traducir y colaborar en varios idiomas. Si tu proyecto necesita traducciones o documentación multilingüe, ¡escríbeme!
 
 - 🇪🇸 Español
+- 🇬🇧 English
+- *(y más idiomas — consúltame)*
 
 ## 🛠️ Tecnologías e intereses
 
@@ -39,7 +41,7 @@ Me interesa contribuir a proyectos abiertos, especialmente aquellos relacionados
 [![Email](https://img.shields.io/badge/Email-btclnat@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:btclnat@gmail.com)
 [![X](https://img.shields.io/badge/X-@delgadoamaran-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/delgadoamaran)
 [![Telegram](https://img.shields.io/badge/Telegram-@yuridig-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yuridig)
-[![Nostr](https://img.shields.io/badge/Nostr-btclnat@cubabitcoin.org-8E44AD?style=for-the-badge&logo=nostr&logoColor=white)](mailto:btclnat@cubabitcoin.org)
+[![Nostr](https://img.shields.io/badge/Nostr-btclnat@cubabitcoin.org-8E44AD?style=for-the-badge&logo=nostr&logoColor=white)](https://njump.me/npub1dhttjg8sjk4arx0qywsu9s7c09sxagrz5kktvsl78dfqwy9erurqjfujxq)
 
 **Nostr npub:** `npub1dhttjg8sjk4arx0qywsu9s7c09sxagrz5kktvsl78dfqwy9erurqjfujxq`
 
@@ -47,4 +49,4 @@ Me interesa contribuir a proyectos abiertos, especialmente aquellos relacionados
 
 Si te gusta mi trabajo o quieres apoyar la educación sobre Bitcoin, puedes invitarme a un café por Lightning:
 
-[![Invítame a un café](https://img.shields.io/badge/☕_Invítame_a_un_café-btclnat@lachispa.me-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)](mailto:btclnat@lachispa.me)
+[![Invítame a un café](https://img.shields.io/badge/☕_Invítame_a_un_café-btclnat@lachispa.me-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)](lightning:btclnat@lachispa.me)
