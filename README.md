@@ -32,9 +32,10 @@ Me interesa contribuir a proyectos abiertos, especialmente aquellos relacionados
 - 🌱 Aprendiendo buenas prácticas de contribución: issues, PRs, code review
 - 🔗 [Cómo contribuir a Open Source](https://opensource.guide/how-to-contribute/)
 
+
 ## 📊 Clasificación de GitHub
 
-[![GitHub Rank](https://github-readme-stats.vercel.app/api?username=Delgado74&hide=stars,commits,prs,issues,contribs&hide_title=true)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Rank](https://github-readme-stats.vercel.app/api?username=Delgado74&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
 
 ## 📬 Conecta conmigo
 
