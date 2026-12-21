@@ -14,8 +14,6 @@
 Puedo traducir y colaborar en varios idiomas. Si tu proyecto necesita traducciones o documentación multilingüe, ¡escríbeme!
 
 - 🇪🇸 Español
-- 🇬🇧 English
-- *(y más idiomas — consúltame)*
 
 ## 🛠️ Tecnologías e intereses
 
