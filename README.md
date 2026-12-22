@@ -7,7 +7,7 @@
 - 👀 Apasionado por **Bitcoin** y su tecnología
 - 🌱 Actualmente aprendiendo **Lightning Network** y **Arkade-os**
 - 💞️ Buscando colaborar en proyectos de **educación sobre Bitcoin** y **Open Source**
-- 📫 Contáctame: **btclnat@gmail.com**
+- 📫 Contáctame: [btclnat@gmail.com](mailto:btclnat@gmail.com)
 
 ## 🌐 Idiomas / Languages
 
@@ -32,7 +32,6 @@ Me interesa contribuir a proyectos abiertos, especialmente aquellos relacionados
 - 🌱 Aprendiendo buenas prácticas de contribución: issues, PRs, code review
 - 🔗 [Cómo contribuir a Open Source](https://opensource.guide/how-to-contribute/)
 
-
 ## 📊 Clasificación de GitHub
 
 [![GitHub Rank](https://github-readme-stats.vercel.app/api?username=Delgado74&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
@@ -50,4 +49,6 @@ Me interesa contribuir a proyectos abiertos, especialmente aquellos relacionados
 
 Si te gusta mi trabajo o quieres apoyar la educación sobre Bitcoin, puedes invitarme a un café por Lightning:
 
-[![Invítame a un café](https://img.shields.io/badge/☕_Invítame_a_un_café-btclnat@lachispa.me-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)](lightning:lnurl1dp68gurn8ghj7mrpvd5xjumsvyhx6ef09emk2mrv944kummhdchkcmn4wfk8qtmzw33kcmnpws)
+**⚡ Lightning Address:** `btclnat@lachispa.me`
+
+Puedes copiarla y pegarla en una billetera compatible con Lightning Address para enviarme un pago.
