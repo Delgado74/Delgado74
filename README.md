@@ -50,4 +50,4 @@ Me interesa contribuir a proyectos abiertos, especialmente aquellos relacionados
 
 Si te gusta mi trabajo o quieres apoyar la educación sobre Bitcoin, puedes invitarme a un café por Lightning:
 
-[![Invítame a un café](https://img.shields.io/badge/☕_Invítame_a_un_café-btclnat@lachispa.me-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)](lightning:btclnat@lachispa.me)
+[![Invítame a un café](https://img.shields.io/badge/☕_Invítame_a_un_café-btclnat@lachispa.me-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)](lightning:lnurl1dp68gurn8ghj7mrpvd5xjumsvyhx6ef09emk2mrv944kummhdchkcmn4wfk8qtmzw33kcmnpws)
