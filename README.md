@@ -32,9 +32,20 @@ Me interesa contribuir a proyectos abiertos, especialmente aquellos relacionados
 - 🌱 Aprendiendo buenas prácticas de contribución: issues, PRs, code review
 - 🔗 [Cómo contribuir a Open Source](https://opensource.guide/how-to-contribute/)
 
-## 📊 Clasificación de GitHub
+## 📊 Estadísticas de GitHub
 
-[![GitHub Rank](https://github-readme-stats.vercel.app/api?username=Delgado74&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+<p align="center">
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img height="180" alt="Estadísticas de GitHub de Delgado74" src="https://github-stats-extended.vercel.app/api?username=Delgado74&show_icons=true&rank_icon=github&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage&hide_border=true&bg_color=00000000&title_color=F7931A&text_color=8b949e&icon_color=F7931A&ring_color=F7931A&locale=es" />
+  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img height="180" alt="Lenguajes más usados por Delgado74" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Delgado74&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=F7931A&text_color=8b949e&locale=es" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Tarjetas generadas con <a href="https://github.com/stats-organization/github-stats-extended">github-stats-extended</a></sub>
+</p>
 
 ## 📬 Conecta conmigo
 
