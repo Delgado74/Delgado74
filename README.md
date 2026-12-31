@@ -60,4 +60,4 @@ Me interesa contribuir a proyectos abiertos, especialmente aquellos relacionados
 
 Si te gusta mi trabajo o quieres apoyar la educación sobre Bitcoin, puedes invitarme a un café por Lightning:
 
-**⚡ Lightning Address:** `btclnat@lachispa.me`
+⚡ (lightning:btclnat@lachispa.me)
